@@ -1,0 +1,4 @@
+{
+    "command": "npm install && npm run type-check && npm run test:unit -- --run",
+    "working_directory": "/tmp/kavia/workspace/code-generation/online-tic-tac-toe-634945-634954/tic_tac_toe_frontend"
+}
